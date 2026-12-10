@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Serbian Quests Audio - Cities & Classes |cff8888ff(Srpski)|r
 ## Notes: Serbian voice-over for the city, class and profession quests.|n|nSrpski glas: Gradovi i klase.
-## Version: 1.0.0
+## Version: 1.0.1
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## Author: SerbianQuests contributors
 ## Dependencies: SerbianQuests
